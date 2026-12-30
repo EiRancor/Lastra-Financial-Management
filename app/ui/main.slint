@@ -1,0 +1,31 @@
+export component MainWindow inherits Window {
+    title: "Lastra Gerenciamento Financeiro";
+    min-width: 360px;
+    min-height: 600px;
+    preferred-width: 1180px;
+    preferred-height: 760px;
+    background: #0E0F12;
+
+    in property <string> app-title: "Lastra Gerenciamento Financeiro";
+    in property <string> app-subtitle: "Meu painel de acumulação";
+
+    VerticalLayout {
+        alignment: center;
+        spacing: 8px;
+
+        Text {
+            text: root.app-title;
+            color: #FFFFFF;
+            font-size: 28px;
+            font-weight: 700;
+            horizontal-alignment: center;
+        }
+
+        Text {
+            text: root.app-subtitle;
+            color: #9A9FA8;
+            font-size: 14px;
+            horizontal-alignment: center;
+        }
+    }
+}

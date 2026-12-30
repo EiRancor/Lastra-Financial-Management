@@ -1,0 +1,26 @@
+[package]
+name = "lastra-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "lastra_app"
+crate-type = ["lib", "cdylib"]
+
+[[bin]]
+name = "lastra"
+path = "src/main.rs"
+
+[dependencies]
+lastra-core = { path = "../core" }
+slint = { version = "1.19", default-features = false, features = ["compat-1-2", "std", "renderer-software"] }
+
+[target.'cfg(not(target_os = "android"))'.dependencies]
+slint = { version = "1.19", default-features = false, features = ["backend-winit"] }
+
+[target.'cfg(target_os = "android")'.dependencies]
+slint = { version = "1.19", default-features = false, features = ["backend-android-activity-06"] }
+
+[build-dependencies]
+slint-build = "1.19"

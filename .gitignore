@@ -1,0 +1,32 @@
+# Arquivos locais do projeto (não enviar para o GitHub)
+agent.md
+modelo.jpg
+
+# Dados do usuário, backups e arquivos sensíveis
+*.age
+*.csv
+*.bak
+*.tmp
+*.log
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# Rust / Cargo
+/target/
+Cargo.lock
+
+# Slint / Android
+*.apk
+*.aab
+*.keystore
+*.jks
+local.properties
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
